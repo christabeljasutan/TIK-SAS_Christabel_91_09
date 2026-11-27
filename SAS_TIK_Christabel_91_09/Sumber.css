@@ -1,0 +1,128 @@
+body{
+    background-color: rgb(226, 255, 252);
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    color:rgb(150, 72, 4);
+    background-color: rgb(255, 207, 163);
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h2{
+    color:#599dc2;
+    background-color: cornsilk;
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.top-header {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.gambar {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.navver {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 36px;
+    background: linear-gradient(90deg, #ffd1d9 0%, #fff0c2 25%, #d4f8d4 50%, #cde8ff 75%, #f5d0e6 100%);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navver ul {
+    width: 100%;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.navver li.dropdown {
+    position: relative;
+}
+
+.navver li a {
+    display: inline-flex;
+    align-items: center;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.navver li a img {
+    height: 75px;
+    width: auto;
+    display: block;
+}
+
+.navver li a:hover {
+    transform: scale(1.08);
+    opacity: 0.85;
+}
+
+.dropdown-menu {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    list-style: none;
+    margin: 0;
+    padding: 12px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    flex-direction: column;
+    gap: 10px;
+    min-width: 160px;
+    z-index: 1000;
+}
+
+.dropdown-menu li a {
+    display: block;
+    width: 100%;
+}
+
+.dropdown-menu li a img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.navver li.dropdown:hover .dropdown-menu {
+    display: flex !important;
+}
+
+.paragraf {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 25px 35px;
+    width: 80%;
+    margin: 40px auto;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+.paragraf p {
+    margin: 0;
+    line-height: 1.6;
+    text-align: justify;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.footer{
+    background-color: rgb(255, 245, 182);
+    padding: 10px;
+    text-align: center;
+}

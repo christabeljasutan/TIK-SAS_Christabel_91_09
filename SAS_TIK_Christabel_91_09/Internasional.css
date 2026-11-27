@@ -1,0 +1,309 @@
+body{
+    background-color: rgb(226, 255, 252);
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1{
+    color:rgb(150, 72, 4);
+    background-color: rgb(255, 207, 163);
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h2{
+    color:#599dc2;
+    background-color: cornsilk;
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.top-header {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.gambar {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.navver {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 36px;
+    background: linear-gradient(90deg, #ffd1d9 0%, #fff0c2 25%, #d4f8d4 50%, #cde8ff 75%, #f5d0e6 100%);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navver ul {
+    width: 100%;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.navver li.dropdown {
+    position: relative;
+}
+
+.navver li a {
+    display: inline-flex;
+    align-items: center;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.navver li a img {
+    height: 75px;
+    width: auto;
+    display: block;
+}
+
+.navver li a:hover {
+    transform: scale(1.08);
+    opacity: 0.85;
+}
+
+.dropdown-menu {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    list-style: none;
+    margin: 0;
+    padding: 12px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    flex-direction: column;
+    gap: 10px;
+    min-width: 160px;
+    z-index: 1000;
+}
+
+.dropdown-menu li a {
+    display: block;
+    width: 100%;
+}
+
+.dropdown-menu li a img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.navver li.dropdown:hover .dropdown-menu {
+    display: flex !important;
+}
+
+.paragraf {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 25px 35px;
+    width: 80%;
+    margin: 40px auto;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+.paragraf p {
+    margin: 0;
+    line-height: 1.6;
+    text-align: justify;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* Kotak Pengertian Kerja Sama Internasional */
+.intro-box, .program-box, .flip-section {
+    background-color: #ffffff;
+    border-radius: 22px;
+    padding: 35px 40px;
+    width: 82%;
+    max-width: 1050px;
+    margin: 40px auto;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.intro-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.14);
+}
+
+.intro-box h3, .program-box h3, .flip-section h3 {
+    margin: 0 0 22px;
+    text-align: center;
+    font-size: 24px;
+    color: #0b4f78;
+}
+
+.intro-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.intro-content img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 16px;
+    flex-shrink: 0;
+}
+
+.intro-content p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #3d342f;
+    text-align: justify;
+}
+
+/* Kotak Contoh Nyata Kemitraan UNICEF */
+.subtitle {
+    text-align: center;
+    margin: -12px 0 28px;
+    font-size: 15px;
+    color: #6b5b53;
+}
+
+.program-layout {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.program-poster {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.program-poster img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    display: block;
+}
+
+.program-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.info-row {
+    padding: 15px 20px;
+    border-radius: 16px;
+    transition: transform 0.25s ease;
+}
+
+.info-row:hover {
+    transform: translateX(6px);
+}
+
+.info-row h4 {
+    margin: 0 0 5px;
+    font-size: 16px;
+}
+
+.info-row p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.5;
+}
+
+/* Kartu Flip 3D Interaktif */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+.card {
+    width: 240px;
+    height: 265px;
+    perspective: 1000px;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.card:hover .card-inner {
+    transform: rotateY(-180deg);
+}
+
+.front, .back {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.pastel-orange {
+    background: #ffe8d6;
+    color: #5c3a21;
+}
+
+.pastel-blue {
+    background: #d8effc;
+    color: #0b4f78;
+}
+
+.front img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 16px;
+}
+
+.front h4 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.back {
+    transform: rotateY(-180deg);
+}
+
+.back h4 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.back p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.footer{
+    background-color: rgb(255, 245, 182);
+    padding: 10px;
+    text-align: center;
+}
